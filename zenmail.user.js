@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Zenmail
 // @namespace    zenmail
-// @version      2.6.3
+// @version      2.6.4
 // @description  Legacy-HTML Gmail behavior with a modern design: dense list, text toolbar, instant UI, tracker blocking, redirect unwrapping, clean links, command palette, Markdown export, OTP quick-copy, anti-phishing checks. One file, nothing leaves your browser.
 // @author       AmenTheRock
 // @match        https://mail.google.com/*
@@ -62,7 +62,7 @@
    * 0. METADATA + CONSTANTS
    * ===================================================================== */
 
-  const ZM_VERSION = "2.6.3";
+  const ZM_VERSION = "2.6.4";
   const PREFS_KEY = "zenmail:prefs";
   const STATE_KEY = "zenmail:state";
   const LOG = "[Zenmail]";
