@@ -1,9 +1,9 @@
 // ==UserScript==
 // @name         Zenmail
 // @namespace    zenmail
-// @version      2.6.2
+// @version      2.6.3
 // @description  Legacy-HTML Gmail behavior with a modern design: dense list, text toolbar, instant UI, tracker blocking, redirect unwrapping, clean links, command palette, Markdown export, OTP quick-copy, anti-phishing checks. One file, nothing leaves your browser.
-// @author       Zenmail contributors
+// @author       AmenTheRock
 // @match        https://mail.google.com/*
 // @run-at       document-start
 // @noframes
@@ -62,7 +62,7 @@
    * 0. METADATA + CONSTANTS
    * ===================================================================== */
 
-  const ZM_VERSION = "2.6.2";
+  const ZM_VERSION = "2.6.3";
   const PREFS_KEY = "zenmail:prefs";
   const STATE_KEY = "zenmail:state";
   const LOG = "[Zenmail]";
@@ -230,7 +230,7 @@
     commandPalette: true,       // Ctrl+K / ⌘K quick action palette
     keyboardHelp: true,         // "?" opens the shortcut overlay
     showWhatsNew: true,         // one-time toast per version
-    mascot: false,             // Agetha mascot face replaces the Atom glyph (menu toggle)
+    mascot: false,             // Zenny mascot face replaces the Atom glyph (menu toggle)
   };
 
   const storage = {
@@ -2348,13 +2348,13 @@
     return svg;
   };
 
-  // Agetha mascot: sleepy cream-haired face with a paperclip hairclip (Zenmail's mascot)
+  // Zenny mascot: sleepy cream-haired face with a paperclip hairclip (Zenmail's mascot)
   let _mascotId = 0;
   const MASCOT_SVG = (cls) => {
     const uid = ++_mascotId;
     const svg = svgEl("svg", {
       class: cls ? cls + " zm-mascot" : "zm-mascot",
-      viewBox: "0 0 64 64", role: "img", "aria-label": "Zenmail Agetha mascot logo",
+      viewBox: "0 0 64 64", role: "img", "aria-label": "Zenmail Zenny mascot logo",
     });
     const defs = svgEl("defs");
     const grad = svgEl("linearGradient", { id: "zen-mascot-bg-" + uid, x1: "0", y1: "0", x2: "1", y2: "1" });
@@ -2903,7 +2903,7 @@
 
   const whatsNew = {
     notes: [
-      "v2.6.2: Mascot Mode \u2014 flip it in the userscript-manager menu and Agetha (paperclip hairclip and all) takes over the header button, the Atom gear and the settings panel logo",
+      "Mascot Mode \u2014 flip it in the userscript-manager menu and Zenny (paperclip hairclip and all) takes over the header button, the Atom gear and the settings panel logo",
       "Atom-Equal v2.6.1: fixed stale 'Read-only preview' badge in live mode, and injected Zenmail features (OTP quick-copy chips, sender emails, full-date tooltips, clean links, tracker blocking & Copy Markdown) right into Atom-Equal",
     ],
     check() {
@@ -4204,7 +4204,7 @@
         setPref("mascot", !pref.mascot);
         applyMascotMode();
         toast(pref.mascot
-          ? "Mascot mode ON \u2014 Agetha has the button."
+          ? "Mascot mode ON \u2014 Zenny has the button."
           : "Mascot mode OFF \u2014 classic icon restored.");
       });
       GM_registerMenuCommand("Zen mode (hide inbox)", () => safely("zen", toggleZen));

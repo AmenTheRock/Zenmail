@@ -1,6 +1,6 @@
 <div align="center">
   <img src="icon.svg" width="112" alt="Zenmail logo" />
-  <img src="mascot.svg" width="112" alt="Zenmail Agetha mascot" />
+  <img src="mascot.svg" width="112" alt="Zenmail Zenny mascot" />
   <h1>Zenmail</h1>
   <p><strong>Legacy-HTML Gmail behavior with a modern design, plus privacy tools and power commands. One file, nothing leaves your browser.</strong></p>
   <p>
@@ -90,8 +90,8 @@ inbox to match the preview's look.
 
 ## Mascot mode
 
-v2.6.2: open your userscript manager's menu and toggle **Mascot mode**, and
-Agetha (the sleepy, paperclip-haired face up top) takes over the header
+Open your userscript manager's menu and toggle **Mascot mode**, and
+Zenny (the sleepy, paperclip-haired face up top) takes over the header
 button, the preview gear and the settings panel logo. Toggle it off and the
 classic icon comes back. The setting is remembered.
 
@@ -124,4 +124,4 @@ button for it.
 
 ## License
 
-[MIT](LICENSE) © Zenmail contributors
+[MIT](LICENSE) © AmenTheRock
