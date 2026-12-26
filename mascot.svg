@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Zenmail Agetha Mascot Logo">
+  <defs>
+    <linearGradient id="zen-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1f242d"/>
+      <stop offset="1" stop-color="#2c3340"/>
+    </linearGradient>
+    <clipPath id="zen-clip">
+      <rect x="1" y="1" width="62" height="62" rx="14.5"/>
+    </clipPath>
+  </defs>
+
+  <rect x="1" y="1" width="62" height="62" rx="14.5" fill="url(#zen-bg)"/>
+
+  <g clip-path="url(#zen-clip)">
+    <!-- Back Hair -->
+    <path d="M0 16 L64 16 L64 64 L0 64 Z" fill="#c4bba8"/>
+
+    <!-- Sleep-Deprived Pale Oat Face -->
+    <path d="M8 64 L7 43 Q6 23 12 14 L52 14 Q58 23 57 43 L56 64 Z" fill="#e8ded7"/>
+
+    <!-- Messy Neck-Length Cream Side Locks -->
+    <path d="M0 21 L8.5 20 L7 58 L2 62 L0 60 Z" fill="#dfd2bc"/>
+    <path d="M55.5 20 L64 21 L64 60 L62 62 L57 58 Z" fill="#dfd2bc"/>
+
+    <!-- Top-Left Warm Cream Block -->
+    <path d="M0 0 L21 0 L18 25 L7 26 L0 24 Z" fill="#e4d8c3"/>
+    <path d="M0 14 L11 19" stroke="#6b6257" stroke-width="0.9" stroke-linecap="round"/>
+
+    <!-- Heavy Choppy White Bedhead Bangs -->
+    <path d="M18 0 L64 0 L64 25 L55 26 L43 25 L36 30 L31 23 L24 26 L16 25 Z" fill="#f7f6f2"/>
+    <path d="M34 0 L32 22 M48 6 L56 17" stroke="#6b6257" stroke-width="0.9" stroke-linecap="round"/>
+
+    <!-- Top-Right Cream Accent -->
+    <path d="M54 0 L64 0 L64 13 L56 12 Z" fill="#dfd0b4"/>
+
+    <!-- Literal Paperclip Hairclip (with subtle Clippy eyes) -->
+    <g transform="translate(13.5, 13.5) rotate(-14)">
+      <path d="M3 4.2 L11.2 4.2 C13.4 4.2, 13.4 7.6, 11.2 7.6 L2.2 7.6 C-0.4 7.6, -0.4 1.2, 2.2 1.2 L12.2 1.2" fill="none" stroke="#232836" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M3 4.2 L11.2 4.2 C13.4 4.2, 13.4 7.6, 11.2 7.6 L2.2 7.6 C-0.4 7.6, -0.4 1.2, 2.2 1.2 L12.2 1.2" fill="none" stroke="#dce3ef" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- Subtle Clippy Nod -->
+      <path d="M3.2 -1 Q4.5 -1.8 5.7 -1 M6.5 -1 Q7.8 -1.8 9 -1" fill="none" stroke="#232836" stroke-width="0.65" stroke-linecap="round"/>
+      <circle cx="4.5" cy="1.1" r="1.45" fill="#ffffff" stroke="#232836" stroke-width="0.65"/>
+      <circle cx="4.8" cy="1.2" r="0.65" fill="#232836"/>
+      <circle cx="7.7" cy="1.1" r="1.45" fill="#ffffff" stroke="#232836" stroke-width="0.65"/>
+      <circle cx="8.0" cy="1.2" r="0.65" fill="#232836"/>
+    </g>
+
+    <!-- Sleepy / Tired-Corpo Droopy Eyes -->
+    <g transform="translate(17.5, 35.5) rotate(-8)">
+      <path d="M-6.3 0 L6.3 0 C6.3 4.6, -6.3 4.6, -6.3 0 Z" fill="#7289a8" stroke="#232836" stroke-width="1.45" stroke-linejoin="round"/>
+    </g>
+    <g transform="translate(46.5, 35.5) rotate(8)">
+      <path d="M-6.3 0 L6.3 0 C6.3 4.6, -6.3 4.6, -6.3 0 Z" fill="#7289a8" stroke="#232836" stroke-width="1.45" stroke-linejoin="round"/>
+    </g>
+
+    <!-- Deadpan Exhausted Mouth -->
+    <path d="M26 51.8 L38 51" fill="none" stroke="#232836" stroke-width="1.6" stroke-linecap="round"/>
+  </g>
+
+  <rect x="1" y="1" width="62" height="62" rx="14.5" fill="none" stroke="#8b9bb4" stroke-width="1.2" opacity="0.7"/>
+</svg>
